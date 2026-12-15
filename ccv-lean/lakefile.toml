@@ -1,0 +1,6 @@
+name = "ccv"
+version = "0.1.0"
+defaultTargets = ["CCV"]
+
+[[lean_lib]]
+name = "CCV"
